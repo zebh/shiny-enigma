@@ -1,0 +1,17 @@
+[project]
+name = "pyrogue"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sebastian Hörberg", email = "sebastian@cozycabin.se" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+pyrogue = "pyrogue:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
