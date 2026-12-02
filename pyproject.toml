@@ -1,4 +1,14 @@
+[build-system]
+requires = ["uv_build<0.12"]
+build-backend = "uv_build"
+
 [project]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Topic :: Games/Entertainment",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+]
 name = "pyrogue"
 description = "Playproject"
 version = "0.0.1"
@@ -16,7 +26,3 @@ pyrogue = "pyrogue:main"
 
 [project.gui-scripts]
 pyrogue = "pyrogue:main"
-
-[build-system]
-requires = ["uv_build"]
-build-backend = "uv_build"
