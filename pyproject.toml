@@ -1,17 +1,22 @@
 [project]
 name = "pyrogue"
-version = "0.1.0"
-description = "Add your description here"
+description = "Playproject"
+version = "0.0.1"
 readme = "README.md"
-authors = [
-    { name = "Sebastian Hörberg", email = "sebastian@cozycabin.se" }
-]
+authors = [{ name = "Sebastian Hörberg", email = "sebastian@cozycabin.se" }]
 requires-python = ">=3.14"
-dependencies = []
+
+dependencies = ["tcod"]
+
+[dependency_groups]
+test = ["pytest", "coverage"]
 
 [project.scripts]
 pyrogue = "pyrogue:main"
 
+[project.gui-scripts]
+pyrogue = "pyrogue:main"
+
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+requires = ["uv_build"]
+build-backend = "uv_build"
