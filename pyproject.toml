@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build<0.12"]
+    requires = ["uv_build<0.14"]
 build-backend = "uv_build"
 
 [project]
@@ -9,8 +9,8 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.14",
 ]
-name = "pyrogue"
-description = "Playproject"
+name = "shiny-enigma"
+description = "Play-project"
 version = "0.0.1"
 readme = "README.md"
 authors = [{ name = "Sebastian Hörberg", email = "sebastian@cozycabin.se" }]
