@@ -1,0 +1,12 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.py]
+# Black style
+max_line_length = 88
+indent_size = 4
+indent_style = space

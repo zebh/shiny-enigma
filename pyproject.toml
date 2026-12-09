@@ -21,8 +21,55 @@ dependencies = ["tcod"]
 [dependency_groups]
 test = ["pytest", "coverage"]
 
+[dependency-groups]
+dev = ["ruff>=0.17.6", "ty>=1.3.0"]
+
 [project.scripts]
 pyrogue = "pyrogue:main"
 
 [project.gui-scripts]
 pyrogue = "pyrogue:main"
+
+[tool.ruff]
+builtins = ["_"]
+fix = false
+fixable = ["ALL"]
+unsafe-fixes = true
+show-fixes = true
+target-version = "py314"
+
+
+[tool.ruff.format]
+preview = true
+docstring-code-format = true
+docstring-code-line-length = "dynamic"
+
+[tool.ruff.lint]
+preview = true
+extend-select = [
+    "B",    # bugbear
+    "C4",   # comprehensions
+    "FA",   # flake8-future-annotations
+    "ISC",  # flake8-implicit-str-concat
+    "INT",  # flake8-gettext
+    "LOG",  # flake8-logging
+    "G",    # flake8-logging-format
+    "PIE",  # flake8-pie
+    "PYI",  # flake8-pyi
+    "PT",   # flake8-pytest-style
+    "SIM",  # flake8-simplify
+    "PTH",  # flake8-use-pathlib
+    "I",    # isort
+    "N",    # pep8-naming
+    "PERF", # perflint
+    "E",    # pycodestyle
+    "W",    # pycodestyle
+    "F",    # pyflakes
+    "PL",   # pylint
+    "UP",   # pyupgrade
+    "FURB", # refurb
+]
+future-annotations = true
+
+[tool.ruff.lint.flake8-annotations]
+ignore-fully-untyped = true
