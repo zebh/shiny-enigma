@@ -17,7 +17,7 @@ class InGame:
 
     def on_event(self, event: tcod.event.Event) -> None:
         """Handle events for the in-game state."""
-        (player,) = g.world.Q.all_of(targs=[IsPlayer])
+        (player,) = g.world.Q.all_of(tags=[IsPlayer])
         match event:
             case tcod.event.Quit():
                 raise SystemExit
