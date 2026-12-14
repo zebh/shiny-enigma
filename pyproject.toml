@@ -1,9 +1,5 @@
 [build-system]
-<<<<<<< Updated upstream
-    requires = ["uv_build<0.14"]
-=======
-requires = ["uv_build<=0.12"]
->>>>>>> Stashed changes
+requires = ["uv_build<0.14"]
 build-backend = "uv_build"
 
 [project]
@@ -20,7 +16,7 @@ readme = "README.md"
 authors = [{ name = "Sebastian Hörberg", email = "sebastian@cozycabin.se" }]
 requires-python = ">=3.14"
 
-dependencies = ["tcod","tcod-ecs","attrs"]
+dependencies = ["tcod", "tcod-ecs", "attrs"]
 
 [dependency_groups]
 test = ["pytest", "coverage"]
@@ -34,7 +30,6 @@ pyrogue = "pyrogue:main"
 [project.gui-scripts]
 pyrogue = "pyrogue:main"
 
-<<<<<<< Updated upstream
 [tool.ruff]
 builtins = ["_"]
 fix = false
@@ -42,7 +37,6 @@ fixable = ["ALL"]
 unsafe-fixes = true
 show-fixes = true
 target-version = "py314"
-
 
 [tool.ruff.format]
 preview = true
@@ -78,7 +72,6 @@ future-annotations = true
 
 [tool.ruff.lint.flake8-annotations]
 ignore-fully-untyped = true
-=======
+
 [tool.ty.environment]
 root = ["src/pyrogue"]
->>>>>>> Stashed changes
