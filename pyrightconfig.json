@@ -1,0 +1,15 @@
+{
+  "include": [
+    "src"
+  ],
+
+  "exclude": [
+    "**/__pycache__"
+  ],
+
+  "executionEnvironments": [
+    {
+      "root": "src"
+    }
+  ]
+}
